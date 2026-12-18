@@ -16,14 +16,14 @@ Still to fill in (search for `[...]` or placeholder links in `index.html`):
 |---|---|
 | `cv.pdf` link | Put your CV as `cv.pdf` in this folder, or change the link |
 | GitHub / LinkedIn URLs | Your profile URLs (currently point to the homepages) |
-| News items | Dated updates — replace the two `[Month Year]` placeholders |
-| Office line | Your office address |
 
 ## Customize further
 
 - Colors and fonts: CSS variables at the top of `styles.css`
-  (imec house style: white background, imec purple `#90298D` accent,
-  dark grey `#3C3C3B` text, Gill Sans MT)
+  (white background, suit-matched blue `#3C759F` accent sampled from the
+  hero photo, dark grey `#3C3C3B` text)
+- Hero photo: `photo-color.jpg` (in use) and `photo-bw.jpg` (black-and-white
+  alternative) — swap the `src` in `index.html` to switch
 - Design is intentionally minimal: no rounded corners, shadows or gradients
 - Sections: add/remove `<section>` blocks in `index.html` (keep the matching nav link in sync)
 

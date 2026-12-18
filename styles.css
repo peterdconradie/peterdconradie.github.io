@@ -1,13 +1,14 @@
 /* ---------- imec house style ----------
-   White background, imec purple #90298D accent, dark grey #3C3C3B text,
-   Gill Sans MT. Minimal: no rounded corners, no shadows, no gradients. */
+   White background, suit-matched blue #3C759F accent (sampled from the
+   hero photo; close to imec blue #3F98BD), dark grey #3C3C3B text.
+   Minimal: no rounded corners, no shadows, no gradients. */
 
 :root {
   --bg: #ffffff;
   --text: #3c3c3b;
   --text-muted: #929497;
   --border: #e3e3e3;
-  --accent: #d05701;
+  --accent: #3c759f;
   --font: Arial, sans-serif;
 }
 
@@ -81,9 +82,19 @@ h1, h2, h3 { line-height: 1.25; font-weight: 600; }
 
 /* ---------- Hero ---------- */
 .hero {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 56px;
+  align-items: center;
   padding-top: 88px;
   padding-bottom: 64px;
   border-bottom: 1px solid var(--border);
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .hero-kicker {
@@ -259,7 +270,12 @@ h1, h2, h3 { line-height: 1.25; font-weight: 600; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 640px) {
-  .hero { padding-top: 56px; }
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding-top: 56px;
+  }
+  .hero-photo { max-width: 280px; }
   .nav-links { gap: 16px; }
   .nav-links a { font-size: 0.88rem; }
   .news-list li { grid-template-columns: 1fr; gap: 4px; }
