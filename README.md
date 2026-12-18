@@ -18,11 +18,13 @@ Still to fill in (search for `[...]` or placeholder links in `index.html`):
 | GitHub / LinkedIn URLs | Your profile URLs (currently point to the homepages) |
 | News items | Dated updates — replace the two `[Month Year]` placeholders |
 | Office line | Your office address |
-| `PC` in the hero card | Your initials, or replace the card with a photo (`<img>`) |
 
 ## Customize further
 
 - Colors and fonts: CSS variables at the top of `styles.css`
+  (imec house style: white background, imec purple `#90298D` accent,
+  dark grey `#3C3C3B` text, Gill Sans MT)
+- Design is intentionally minimal: no rounded corners, shadows or gradients
 - Sections: add/remove `<section>` blocks in `index.html` (keep the matching nav link in sync)
 
 ## Preview locally
@@ -57,5 +59,5 @@ After that, every `git push` updates the site automatically.
 ## Files
 
 - `index.html` — all content
-- `styles.css` — design (light/dark themes via CSS variables)
-- `script.js` — dark-mode toggle and footer year
+- `styles.css` — design (imec house style, minimal)
+- `script.js` — footer year
