@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name — Home</title>
+  <meta name="description" content="Personal website of Your Name — [your field] at [your institution].">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="nav-brand" href="#top">Your Name</a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span class="icon-sun">☀️</span>
+        <span class="icon-moon">🌙</span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero container" id="top">
+      <div class="hero-text">
+        <p class="hero-kicker">👋 Hello, I'm</p>
+        <h1>Your Name</h1>
+        <p class="hero-role">[Your title] · [Your department] · [Your institution]</p>
+        <p class="hero-bio">
+          Replace this paragraph with a short bio: who you are, what you work on,
+          and what you care about. Two or three sentences is perfect.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="mailto:you@example.com">Get in touch</a>
+          <a class="btn btn-ghost" href="cv.pdf">Download CV</a>
+        </div>
+        <ul class="social-links">
+          <li><a href="https://scholar.google.com" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://twitter.com" target="_blank" rel="noopener">Twitter/X</a></li>
+        </ul>
+      </div>
+      <div class="hero-card" aria-hidden="true">
+        <div class="hero-avatar">YN</div>
+        <div class="hero-card-lines">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research interests -->
+    <section class="section container" id="research">
+      <h2>Research interests</h2>
+      <p class="section-intro">Replace these with your own topics — each card can link to a project or paper.</p>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Topic one</h3>
+          <p>A one-line description of this research topic.</p>
+        </article>
+        <article class="card">
+          <h3>Topic two</h3>
+          <p>A one-line description of this research topic.</p>
+        </article>
+        <article class="card">
+          <h3>Topic three</h3>
+          <p>A one-line description of this research topic.</p>
+        </article>
+        <article class="card">
+          <h3>Topic four</h3>
+          <p>A one-line description of this research topic.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section class="section container" id="news">
+      <h2>News</h2>
+      <ul class="news-list">
+        <li>
+          <span class="news-date">[Month Year]</span>
+          <span class="news-text">Started a new position as [title] at [institution].</span>
+        </li>
+        <li>
+          <span class="news-date">[Month Year]</span>
+          <span class="news-text">Our paper "[Paper title]" was accepted at [venue].</span>
+        </li>
+        <li>
+          <span class="news-date">[Month Year]</span>
+          <span class="news-text">Received a [grant/award name] for [project].</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- About / background -->
+    <section class="section container" id="about">
+      <h2>Background</h2>
+      <p>
+        Use this section for your story: where you studied, previous positions,
+        awards, and anything else that doesn't fit elsewhere. Keep paragraphs short.
+      </p>
+      <p>
+        You can also list grants, teaching, or service here — or delete this section entirely.
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <h2>Contact</h2>
+      <p>
+        The best way to reach me is by email:
+        <a href="mailto:you@example.com">you@example.com</a>.
+        You can also find me on
+        <a href="https://github.com" target="_blank" rel="noopener">GitHub</a> and
+        <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>.
+      </p>
+      <p class="office">Office: [building, room] · [street address] · [city]</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year">2025</span> Your Name · Built with plain HTML, hosted on GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
