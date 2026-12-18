@@ -7,8 +7,8 @@
   --text: #3c3c3b;
   --text-muted: #929497;
   --border: #e3e3e3;
-  --accent: #90298d;
-  --font: "Gill Sans MT", "Gill Sans", "Calibri", Arial, sans-serif;
+  --accent: #d05701;
+  --font: Arial, sans-serif;
 }
 
 /* ---------- Base ---------- */
@@ -214,6 +214,33 @@ h1, h2, h3 { line-height: 1.25; font-weight: 600; }
 
 .news-text { color: var(--text); }
 .news-text em { color: var(--text-muted); }
+
+/* ---------- Projects ---------- */
+.section h2.subsection { margin-top: 56px; }
+
+.project-list { list-style: none; }
+
+.project {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+.project:first-child { padding-top: 0; }
+.project:last-child { border-bottom: none; }
+
+.project h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+.project-title {
+  font-style: italic;
+  margin-bottom: 6px !important;
+}
+.project-meta {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 10px !important;
+}
+.project p:last-child { margin-bottom: 0; }
 
 .office {
   font-size: 0.95rem;
