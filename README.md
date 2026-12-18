@@ -3,25 +3,27 @@
 A clean, modern personal academic website — plain HTML/CSS/JS, no build step,
 ready to publish for free on GitHub Pages (like martenovaere.github.io).
 
-## Customize
+## Current state
 
-All content lives in `index.html`. Search for these placeholders and replace them:
+Most content is already filled in for **dr. Peter Conradie** (senior researcher,
+imec-mict-UGent, Ghent University), based on his public UGent page and
+Google Scholar profile. Publication details were gathered via web search —
+**double-check titles, years and venues before publishing.**
+
+Still to fill in (search for `[...]` or placeholder links in `index.html`):
 
 | Placeholder | What to put there |
 |---|---|
-| `Your Name` | Your name (appears in the nav, hero, footer, and page title) |
-| `[Your title] · [Your department] · [Your institution]` | e.g. `Assistant Professor · Department of Economics · Ghent University` |
-| Hero bio paragraph | 2–3 sentences about who you are and what you work on |
-| `you@example.com` | Your email address (appears twice) |
-| `cv.pdf` | Put your CV as `cv.pdf` in this folder, or change the link |
-| Social links | Your Google Scholar, GitHub, LinkedIn, Twitter/X URLs |
-| Research cards | Your research topics (add or remove `<article class="card">` blocks) |
-| News items | Dated updates (add or remove `<li>` entries) |
-| Background section | Your story: education, previous positions, grants |
+| `cv.pdf` link | Put your CV as `cv.pdf` in this folder, or change the link |
+| GitHub / LinkedIn URLs | Your profile URLs (currently point to the homepages) |
+| News items | Dated updates — replace the two `[Month Year]` placeholders |
 | Office line | Your office address |
-| `YN` in the hero card | Your initials (or replace the whole card with a photo: an `<img>` works too) |
+| `PC` in the hero card | Your initials, or replace the card with a photo (`<img>`) |
 
-Colors and fonts can be tweaked via the CSS variables at the top of `styles.css`.
+## Customize further
+
+- Colors and fonts: CSS variables at the top of `styles.css`
+- Sections: add/remove `<section>` blocks in `index.html` (keep the matching nav link in sync)
 
 ## Preview locally
 
@@ -34,14 +36,13 @@ python3 -m http.server 8000
 
 1. Create a GitHub account if you don't have one, and note your **username**.
 2. Create a **new public repository** named exactly `<username>.github.io`
-   (e.g. `janedoe.github.io`).
+   (e.g. `peterconradie.github.io`).
 3. Push this folder's contents to that repo:
 
    ```bash
    cd personal-website
-   git init
    git add .
-   git commit -m "Initial commit"
+   git commit -m "Update content"
    git branch -M main
    git remote add origin https://github.com/<username>/<username>.github.io.git
    git push -u origin main
