@@ -186,28 +186,6 @@ h1, h2, h3 { line-height: 1.25; font-weight: 600; }
 
 .section p { margin-bottom: 16px; max-width: 70ch; }
 
-/* ---------- Research interests: minimal list, no boxes ---------- */
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  gap: 32px 40px;
-}
-
-.card {
-  border-top: 1px solid var(--border);
-  padding-top: 16px;
-}
-.card h3 {
-  font-size: 1.05rem;
-  margin-bottom: 8px;
-  color: var(--accent);
-}
-.card p {
-  font-size: 0.95rem;
-  color: var(--text-muted);
-  margin: 0;
-}
-
 /* ---------- Lists (publications, news) ---------- */
 .news-list { list-style: none; }
 
